@@ -1,0 +1,12 @@
+.accordion {
+    width: 50%;
+}
+
+.dropdown-menu {
+    width: 550px;
+}
+
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}

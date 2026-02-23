@@ -1,0 +1,588 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: white;
+    display: flex;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 10%;
+    border-bottom: 0.1px solid black;
+    gap: 10%;
+    text-wrap: nowrap;
+}
+.head1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+}
+.head1>img {
+    height: 25px;
+    width: 25px;
+}
+.head2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-weight: 500;
+}
+.head2>p:hover {
+    text-decoration: underline;
+}
+.head2>button {
+    background-color: white;
+}
+
+.div1 {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 100px;
+}
+.div2:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+.div3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 40px;
+    font-weight: 500;
+}
+.div3>p:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+.div3>button {
+    height: 30px;
+    width: 180px;
+    border-radius: 20px;
+    background-color: oldlace;
+    border: 1px solid white;
+    font-weight: 500;
+}
+.div3>button:hover {
+    cursor: pointer;
+}
+
+.div5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.div6 {
+    display: inline;
+    padding: 10px 15%;
+    text-align: center;
+}
+h1 {
+    font-weight: 700;
+    font-size: 70px;
+}
+.red a {
+    text-decoration: none;
+    color: red;
+    cursor: auto;
+}
+.div7 {
+    display: inline;
+    padding: 30px 25%;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 500;
+}
+.div8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 5%;
+    padding: 60px 10%;
+}
+.div9>img {
+    width: 100%;
+}
+.div10>h2 {
+    font-size: 35px;
+    font-weight: 700;
+}
+.div10>p {
+    font-size: 18px;
+    font-weight: 500;
+}
+.div10>button {
+    height: 50px;
+    width: 70%;
+    border-radius: 30px;
+    border: 1px solid black;
+    color: white;
+    background-color: black;
+    font-size: 15px;
+    font-weight: 700;
+}
+.div10>button:hover {
+    cursor: pointer;
+}
+.div11 {
+    padding: 60px 170px;
+    font-size: 40px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.div12 {
+    display: flex;
+    padding: 30px 10%;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+.div13 {
+    background-color: oldlace;
+    width: 30%;
+    border-radius: 15px;
+    padding: 10px 2%;
+}
+.p1 {
+    color: black;
+    font-weight: 700;
+    font-size: 50px;
+}
+.p2 {
+    font-size: 23px;
+}
+.div14 {
+    padding: 20px 10%;
+    padding-top: 150px;
+    font-size: 30.5px;
+    font-weight: 700;
+    text-align: center;
+}
+.div15 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px 50px;
+}
+.div15>img {
+    height: 50px;
+}
+.div15>p {
+    font-size: 17px;
+}
+.div16 {
+    padding: 40px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+.div17>h1 {
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: auto;
+}
+.div17>p {
+    font-size: 20px;
+    font-weight: 500;
+}
+.div17>button {
+    height: 60px;
+    width: 140px;
+    border-radius: 35px;
+    background-color: white;
+    font-size: 15px;
+    font-weight: 700;
+    border: 3px solid black;
+}
+.div17>button:hover {
+    background-color: black;
+    cursor: pointer;
+    color: white;
+}
+.div18 {
+    padding-right: 40px;
+}
+.div18>img {
+    width: 100%;
+}
+.div19 {
+    padding: 40px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10%;
+}
+
+.div21>h1 {
+    font-size: 35px;
+    font-weight: 700;
+}
+.div21>p {
+    font-size: 20px;
+    font-weight: 500;
+}
+.div21>button {
+    height: 60px;
+    width: 140px;
+    border-radius: 35px;
+    background-color: white;
+    font-size: 15px;
+    font-weight: 700;
+    border: 3px solid black;
+}
+.div21>button:hover {
+    background-color: black;
+    cursor: pointer;
+    color: white;
+}
+
+.div20>img {
+    width: 100%;
+}
+.div22 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: center;
+    padding: 100px 50px;
+    font-size: 45px;
+    font-weight: 700;
+}
+.div23 {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: row;
+    padding: 10px 100px;
+    gap: 5px;
+}
+.div23>button {
+    font-size: 18px;
+    font-weight: 500;
+}
+.b1 {
+    height: 45px;
+    width: 45px;
+    border-radius: 5px;
+    border: transparent;
+}
+.b1:hover {
+    cursor: pointer;
+}
+.b2 {
+    height: 45px;
+    width: 210px;
+    border-radius: 5px;
+    border: transparent;
+    background-color: white;
+}
+.b2:hover {
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+.b3 {
+    height: 45px;
+    width: 150px;
+    border: transparent;
+    border-radius: 5px;   
+    background-color: white;
+}
+.b3:hover {
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+.b4 {
+    height: 45px;
+    width: 140px;
+    border: transparent;
+    border-radius: 5px;   
+    background-color: white;
+}
+.b4:hover {
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+.b5 {
+    height: 45px;
+    width: 115px;
+    border: transparent;
+    border-radius: 5px;   
+    background-color: white;
+}
+.b5:hover {
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+.b6 {
+    height: 45px;
+    width: 85px;
+    border: transparent;
+    border-radius: 5px;   
+    background-color: white;
+}
+.b6:hover {
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+.div24 {
+    display: flex;
+    flex-direction: row;
+    padding: 30px 100px;
+    gap: 25px;
+    width: 100%;
+}
+.div25>img, .crop {
+    width: 100%;
+    border-radius: 15px;
+}
+.crop {
+    background-image: url(media/PinLab-156__1_.webp);
+    background-size: cover;
+    height: 190px;
+}
+.div25>p a {
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+    font-weight: 400;
+}
+.div25 {
+    width: 32%;
+}
+.div25>p {
+    width: 100%;
+}
+.div25:hover .link1 {
+    text-decoration: underline;
+}
+.div25:hover {
+    cursor: pointer;
+}
+.div26:hover {
+    cursor: pointer;
+}
+.b7 {
+    width: 125px;
+    height: 25px;
+    background-color: white;
+    border: transparent;
+}
+.b8 {
+    width: 140px;
+    height: 25px;
+    border-radius: 5px;
+    border: transparent;
+}
+.b9 {
+    width: 70px;
+    height: 25px;
+    border-radius: 5px;
+    border: transparent;
+}
+.b10 {
+    width: 85px;
+    height: 25px;
+    background-color: white;
+    border: transparent;
+}
+.b11 {
+    width: 70px;
+    height: 25px;
+    border-radius: 5px;
+    border: transparent;
+}
+.b12 {
+    width: 85px;
+    height: 25px;
+    border-radius: 5px;
+    border: transparent;
+}
+.b13 {
+    width: 85px;
+    height: 25px;
+    background-color: white;
+    border: transparent;
+}
+.b14 {
+    width: 140px;
+    height: 25px;
+    border-radius: 5px;
+    border: transparent;
+}
+.b15 {
+    width: 70px;
+    height: 25px;
+    border-radius: 5px;
+    border: transparent;
+}
+.b16 {
+    width: 85px;
+    height: 25px;
+    background-color: white;
+    border: transparent;
+}
+.b17 {
+    width: 90px;
+    height: 25px;
+    border-radius: 5px;
+    border: transparent;
+}
+.b18 {
+    width: 110px;
+    height: 25px;
+    background-color: white;
+    border: transparent;
+}
+.div27 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 100px 100px;
+}
+.div27>button {
+    color: black;
+    border: 3px solid black;
+    background-color: white;
+    height: 65px;
+    width: 130px;
+    border-radius: 35px;
+    font-size: 18px;
+    font-weight: 500;
+}
+.div27>button:hover {
+    color: white;
+    cursor: pointer;
+    background-color: black;
+}
+.div28 {
+    display: flex;
+    flex-direction: row;
+    padding: 30px 100px;
+    gap: 33px;
+    width: 100%;
+}
+.div29{
+    width: 25%;
+}
+
+.div31 {
+    width: 100%;
+}
+
+.div29:hover p{
+    text-decoration: underline;
+}
+
+
+.div31>img {
+    width: 100%;
+    border-radius: 15px;
+}
+.div31>img:hover {
+    cursor: pointer;
+}
+.img1:hover .p3 {
+    text-decoration: underline;
+}
+.div30 {
+    padding: 20px 1px;
+}
+.p3 {
+    text-align: center;
+    font-size: 17px;
+    font-weight: 400;
+}
+.div32 {
+    padding: 70px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    background-color: white;
+}
+.div33 {
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.div33>p {
+    font-size: 30px;
+    font-weight: 600;
+}
+.div33>select {
+    background-color: antiquewhite;
+    border: transparent;
+    text-align: center;
+    height: 30px;
+    border-radius: 5px;
+}
+.div33>select:hover {
+    cursor: pointer;
+}
+.div34 {
+    display: flex;
+    justify-content:flex-start;
+    align-items:flex-start;
+    flex-direction: row;
+    background-color: white;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+.div35>p {
+    font-size: 16px;
+    font-size: 500;
+    padding-bottom: 8px;
+}
+.div35>p:hover {
+    cursor: pointer;
+}
+.footer-links {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 85%;
+    margin: 0 auto;
+    gap: 25px;
+    padding-bottom: 40px;
+}
+
+.footer-links a {
+    font-size: 13px;
+    text-decoration: none;
+    color: rgb(117,117,117);
+
+}
+
+
+@media (min-width: 576px) and (max-width: 768px) {
+    .div3>p {
+        display: none;
+    }
+    .div13 {
+        width: 35%;
+    }
+    .div33 {
+        align-items: flex-start;
+    }
+}

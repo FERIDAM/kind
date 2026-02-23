@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <h1 class="text-info bg-danger border-top border-3 border-info d-none d-md-block px-5 mx-5">Hello Bootstrap</h1>
+
+<div class="dropdown">
+  <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Dropdown button
+  </button>
+  <div class="dropdown-menu">
+    <div class="d-flex flex-wrap g-3">
+      <div class="dropdown-menu-item">
+        <img src="media/https___storage.googleapis.com_new-abeg-avatar-dev_piggyvest-cms-staging_piggybank_icon_bd14f39497_piggybank_icon_bd14f39497.png" alt="">
+        <b>Piggyvest</b>
+      </div>
+      <div class="dropdown-menu-item">
+        <img src="media/https___storage.googleapis.com_new-abeg-avatar-dev_piggyvest-cms-staging_piggybank_icon_bd14f39497_piggybank_icon_bd14f39497.png" alt="">
+        <b>Piggyvest</b>
+      </div>
+      <div class="dropdown-menu-item">
+        <img src="media/https___storage.googleapis.com_new-abeg-avatar-dev_piggyvest-cms-staging_piggybank_icon_bd14f39497_piggybank_icon_bd14f39497.png" alt="">
+        <b>Piggyvest</b>
+      </div>
+      <div class="dropdown-menu-item">
+        <img src="media/https___storage.googleapis.com_new-abeg-avatar-dev_piggyvest-cms-staging_piggybank_icon_bd14f39497_piggybank_icon_bd14f39497.png" alt="">
+        <b>Piggyvest</b>
+      </div>
+      <div class="dropdown-menu-item">
+        <img src="media/https___storage.googleapis.com_new-abeg-avatar-dev_piggyvest-cms-staging_piggybank_icon_bd14f39497_piggybank_icon_bd14f39497.png" alt="">
+        <b>Piggyvest</b>
+      </div>
+      <div class="dropdown-menu-item">
+        <img src="media/https___storage.googleapis.com_new-abeg-avatar-dev_piggyvest-cms-staging_piggybank_icon_bd14f39497_piggybank_icon_bd14f39497.png" alt="">
+        <b>Piggyvest</b>
+      </div>
+    </div>
+  </div>
+  </div>
+<a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+  Link with href
+</a>
+<button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+  Button with data-bs-target
+</button>
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasExampleLabel">Offcanvas</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div>
+      Some text as placeholder. In real life you can have the elements you have chosen. Like, text, images, lists, etc.
+    </div>
+    <div class="dropdown mt-3">
+      <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+        Dropdown button
+      </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Action</a></li>
+        <li><a class="dropdown-item" href="#">Another action</a></li>
+        <li><a class="dropdown-item" href="#">Something else here</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="container-fluid">
+  <div class="row gx-3 mb-5 bg-danger border border-info">
+    <div class="col col-5 border border-3 border-info">Column 1</div>
+    <div class="col col-4 border border-3 border-info">Column 2</div>
+    <div class="col col-3 border border-3 border-info">Column 3</div>
+  </div>
+</div>
+
+<div style="height: 500px;" class="container-fluid bg-danger"></div>
+<div class="container px-4 text-center d-grid">
+  <div class="row g-5">
+    <div class="col bg-danger">
+      <div class="p-3">Custom column padding</div>
+    </div>
+    <div class="col bg-danger">
+      <div class="p-3">Custom column padding</div>
+    </div>
+  </div>
+</div>
+
+    
+
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        ...
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="liveAlertPlaceholder"></div>
+<button type="button" class="btn btn-primary" id="liveAlertBtn">Show live alert</button>
+
+
+<button type="button" class="btn btn-primary position-relative">
+  Inbox
+  <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+    99+
+    <span class="visually-hidden">unread messages</span>
+  </span>
+</button>
+
+<p class="d-inline-flex gap-1">
+  <a class="btn btn-primary" data-bs-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample">
+    Link with href
+  </a>
+  <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+    Button with data-bs-target
+  </button>
+</p>
+<div class="collapse" id="collapseExample">
+  <div class="card card-body">
+    Some placeholder content for the collapse component. This panel is hidden by default but revealed when the user activates the relevant trigger.
+  </div>
+</div>
+
+
+
+<script>
+    const alertPlaceholder = document.getElementById('liveAlertPlaceholder')
+const appendAlert = (message, type) => {
+  const wrapper = document.createElement('div')
+  wrapper.innerHTML = [
+    `<div class="alert alert-${type} alert-dismissible" role="alert">`,
+    `   <div>${message}</div>`,
+    '   <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>',
+    '</div>'
+  ].join('')
+
+  alertPlaceholder.append(wrapper)
+}
+
+const alertTrigger = document.getElementById('liveAlertBtn')
+if (alertTrigger) {
+  alertTrigger.addEventListener('click', () => {
+    appendAlert('Nice, you triggered this alert message!', 'success')
+  })
+}
+
+</script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
